@@ -1,0 +1,8 @@
+{
+  "name": "AI Content Checker",
+  "description": "An AI-powered tool to simulate content scanning for potentially copyrighted audio/video segments and suggest alternative safe audio. Designed for creators facing copyright challenges on platforms like YouTube and TikTok.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
